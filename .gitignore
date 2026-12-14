@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated data and results
+data/episodes/*.json
+results/*
+!results/.gitkeep
+
+# OS / editors
+.DS_Store
+.ipynb_checkpoints/
